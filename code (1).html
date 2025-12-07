@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electro Man - Professional Electrician Services in Karachi</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        ul {
+            list-style: none;
+        }
+
+        /* Header and Navigation */
+        header {
+            background-color: #003366; /* Dark Blue */
+            color: #fff;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #ffcc00; /* Yellow */
+        }
+        .nav-links {
+            display: flex;
+        }
+        .nav-links li {
+            margin-left: 2rem;
+        }
+        .nav-links a {
+            color: #fff;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover {
+            color: #ffcc00; /* Yellow */
+        }
+
+        /* Sections */
+        section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .hero {
+            background: linear-gradient(to right, #003366, #0055aa); /* Blue gradient */
+            color: #fff;
+            text-align: center;
+            padding: 8rem 2rem 4rem;
+            margin-top: 0;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        .btn {
+            background-color: #ffcc00; /* Yellow */
+            color: #003366;
+            padding: 0.8rem 2rem;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #e6b800;
+        }
+
+        /* About Section */
+        .about {
+            background-color: #fff;
+            text-align: center;
+        }
+        .about h2 {
+            color: #003366;
+            margin-bottom: 1rem;
+        }
+        .about p {
+            margin-bottom: 1rem;
+        }
+
+        /* Services Section */
+        .services {
+            background-color: #f4f4f4;
+        }
+        .services h2 {
+            color: #003366;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        .service-item {
+            background-color: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .service-item h3 {
+            color: #003366;
+            margin-bottom: 1rem;
+        }
+
+        /* Why Choose Section */
+        .why-choose {
+            background-color: #fff;
+        }
+        .why-choose h2 {
+            color: #003366;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .why-choose ul {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .why-choose li {
+            margin-bottom: 1rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        .why-choose li::before {
+            content: '⚡';
+            color: #ffcc00;
+            position: absolute;
+            left: 0;
+        }
+
+        /* Contact Section */
+        .contact {
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+        .contact h2 {
+            color: #003366;
+            margin-bottom: 2rem;
+        }
+        .contact p {
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #003366;
+            color: #fff;
+            text-align: center;
+            padding: 1rem 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .nav-links {
+                display: none; /* Simple hide for mobile; could add hamburger menu */
+            }
+            .service-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Electro Man</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#why-choose">Why Choose</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Welcome to Electro Man</h1>
+        <p>Your trusted electrician in Karachi for all residential and commercial electrical needs.</p>
+        <a href="#contact" class="btn">Get in Touch</a>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>Electro Man is owned and operated by Arfat Ahmed, a certified electrician based in Karachi. With 3 years of hands-on experience in the field, Arfat is dedicated to providing safe, reliable, and efficient electrical services.</p>
+        <p>Certified by The Hunar Foundation, we ensure the highest standards of workmanship and customer satisfaction.</p>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="service-grid">
+            <div class="service-item">
+                <h3>House Wiring</h3>
+                <p>Complete residential wiring installations and upgrades for safe and efficient power distribution.</p>
+            </div>
+            <div class="service-item">
+                <h3>Solar Installation</h3>
+                <p>Expert installation of solar panels to help you harness renewable energy and reduce electricity costs.</p>
+            </div>
+            <div class="service-item">
+                <h3>CCTV Cameras Installation</h3>
+                <p>Professional setup of CCTV systems for enhanced security and surveillance.</p>
+            </div>
+            <div class="service-item">
+                <h3>Short Circuit Repair</h3>
+                <p>Quick diagnosis and repair of short circuits to prevent electrical hazards.</p>
+            </div>
+            <div class="service-item">
+                <h3>UPS Wiring and Installation</h3>
+                <p>Installation and wiring of Uninterruptible Power Supply systems for backup power solutions.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-choose" class="why-choose">
+        <h2>Why Choose Electro Man?</h2>
+        <ul>
+            <li>3 years of proven experience in electrical services.</li>
+            <li>Certified by The Hunar Foundation for quality assurance.</li>
+            <li>Reliable and prompt service in Karachi.</li>
+            <li>Affordable pricing with a focus on safety and efficiency.</li>
+            <li>Customer satisfaction guaranteed with every job.</li>
+        </ul>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>Ready to get your electrical issues resolved? Contact Arfat Ahmed today!</p>
+        <p><strong>Phone:</strong> 03102010255 / 03293988496</p>
+        <p><strong>Location:</strong> Karachi, Pakistan</p>
+        <a href="tel:03102010255" class="btn">Call Now</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Electro Man. All rights reserved. Powered by Arfat Ahmed.</p>
+    </footer>
+</body>
+</html>
